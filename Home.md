@@ -30,7 +30,7 @@ There is also a plan to fetch the WAIL assets (e.g., Wayback, Heritrix) on first
 
 As for the method to accomplish this, `git` is too technical and likely not supported unless a library is included in WAIL. In that same regard, anything that is fetched will need to be placed in a very specific, portable location (relative to WAIL), and will need to have its configuration files setup by the WAIL script, so it might be best to keep the fetch procedure in WAIL, whether by http(s), git, curl, or some other method.
 
-## Asset Fetching
+## User Interface
 The user interface must be intuitive for casual PC users. Some UI guidelines should probably be consulted.
 
 Tabs:
