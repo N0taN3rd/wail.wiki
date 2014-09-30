@@ -8,7 +8,7 @@ The state of the source code, especially in regard to the assets that the WAIL u
 -- Contents/ (the core WAIL code/functionality)
 -- build/ (pyinstaller and icons)
 -- bundledApps/
---- heritrix-3.1.2/
+--- heritrix-3.2.0/
 ---- bin/ (the Heritrix executables are in here)
 ---- jobs/ (poll this directory for current/past jobs
 --- html/ (a remnant from warc-proxy)
