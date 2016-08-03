@@ -14,7 +14,7 @@ WAIL supports the three major operating systems.<br>
 * Linux: compiled binary, debian packages coming soon
 * Windows: exec
 
-It must be noted for the **Linux and Windows users ** WAIL relies on the directory structure
+It must be noted for the *Linux and Windows users* WAIL relies on the directory structure
 the application is distrubted in. To make using the application easier create a shortcut to the application binary if your a Windows user or an [desktop entry](https://wiki.archlinux.org/index.php/Desktop_entries) for the Linux users.
 
 Dockerized version coming soon.
@@ -26,4 +26,4 @@ When the application is run for the first time, an automated setup screen will a
 This screen happens only once and is neccessary as WAIL checks to see how much bootstraping is neccessary and does the neccessary steps in that process.<br>
 For any other consecutive launches of WAIL a simpler loading screen appears in which WAIL uses  the time it is visible to ensure that Heritrix and OpenWayback are running.
 
-If you are **Mac OS user** and **do not have Java** installed WAIL will guide you through the process of how to install it. This due Apples requirements for Java on its operating system. For all other supported operating sytems a build of the [OpenJDK](http://openjdk.java.net/) is packaged with the application.
+If you are *Mac OS user* and *do not have Java* installed WAIL will guide you through the process of how to install it. This due Apples requirements for Java on its operating system. For all other supported operating sytems a build of the [OpenJDK](http://openjdk.java.net/) is packaged with the application.
