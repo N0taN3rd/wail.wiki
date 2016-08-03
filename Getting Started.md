@@ -4,7 +4,7 @@
 
 ## Getting WAIL
 
-<a name="#binaries">
+<a name="#binaries"/>
 ### Distribution
 
 WAIL is distrubted through the projects github releases [page](https://github.com/N0taN3rd/wail/releases).<br>
@@ -21,7 +21,7 @@ the application is distrubted in. To make using the application easier create a 
 
 Dockerized version coming soon.
 
-<a name="#running">
+<a name="#running"/>
 ## Running WAIL
 
 Running the application is as simple as clicking on the binary. <br>
