@@ -30,3 +30,5 @@ This screen happens only once and is necessary as WAIL checks to see how much bo
 For any other consecutive launches of WAIL a simpler loading screen appears in which WAIL uses  the time it is visible to ensure that Heritrix and OpenWayback are running.
 
 If you are *Mac OS user* and *do not have Java* installed WAIL will guide you through the process of how to install it. This due Apples requirements for Java on its operating system. For all other supported operating systems a build of the [OpenJDK](http://openjdk.java.net/) is packaged with the application.
+
+Learn more about [[Using WAIL]]
