@@ -1,7 +1,7 @@
 ## Contents
-1. <a href="binaries">Getting WAIL </a>
-2. <a href="running">Running WAIL</a>
-3. <a href="using">Using WAIL</a>
+1. <a href="#binaries">Getting WAIL </a>
+2. <a href="#running">Running WAIL</a>
+3. <a href="#using">Using WAIL</a>
 
 <a name="#binaries">
 ## Getting WAIL
@@ -27,9 +27,3 @@ This screen happens only once and is neccessary as WAIL checks to see how much b
 For any other consecutive launches of WAIL a simpler loading screen appears in which WAIL uses  the time it is visible to ensure that Heritrix and OpenWayback are running.
 
 If you are **Mac OS user** and **do not have Java** installed WAIL will guide you through the process of how to install it. This due Apples requirements for Java on its operating system. For all other supported operating sytems a build of the [OpenJDK](http://openjdk.java.net/) is packaged with the application.
-
-<a name="using">
-## Using Wail
-
-### WAIL Screen
-[[images/frontpage.png]]

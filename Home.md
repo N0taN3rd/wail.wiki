@@ -26,4 +26,4 @@ Both Heritrix and OpenWayback require specific configurations depending on which
 
 WAIL takes care of this for you by packaging everything required to utilize these tools and configures them according to the operating system being run on. Making the only requirement to utilize these tools is that a user can download and run WAIL. Configuration of the crawls is as simple as entering URL(s) into WAIL and pressing a "archive now" button.
 
-Learn more about [[GettingStarted]]
+Learn more about [[Getting Started]]
