@@ -1,17 +1,21 @@
-## Contents
-1. <a href="#binaries">Getting WAIL </a>
-2. <a href="#running">Running WAIL</a>
-3. <a href="#using">Using WAIL</a>
+# Getting WAIL
 
-<a name="#binaries">
-## Getting WAIL
-### Distribution
-WAIL is distrubted through the projects github releases [page](https://github.com/N0taN3rd/wail/releases).<br>
+## Contents
+
+1. [Executable Distribution](#Distribution)
+2. [Running WAIL](#Running)
+
+## Distribution
+
+WAIL is distributed through the projects Github releases [page](https://github.com/N0taN3rd/wail/releases).<br>
 Every time a new version of WAIL is released, application executables will be provided there.<br>
+
 ### Supported Operating Systems
-WAIL supports the three major operating systems.<br>
+
+WAIL supports the three major operating systems.
+
 * Mac OS: dmg installer or a portable .app
-* Linux: compiled binary, debian packages coming soon
+* Linux: compiled binary, Debian packages coming soon
 * Windows: exec
 
 It must be noted for the *Linux and Windows users* WAIL relies on the directory structure
@@ -19,8 +23,9 @@ the application is distrubted in. To make using the application easier create a 
 
 Dockerized version coming soon.
 
-<a name="#running">
-## Running WAIL
+
+## Running
+
 Running the application is as simple as clicking on the binary. <br>
 When the application is run for the first time, an automated setup screen will apear.
 This screen happens only once and is neccessary as WAIL checks to see how much bootstraping is neccessary and does the neccessary steps in that process.<br>
