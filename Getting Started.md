@@ -1,11 +1,10 @@
 ## Contents
 1. <a href="#binaries">Getting WAIL </a>
 2. <a href="#running">Running WAIL</a>
-3. <a href="#using">Using WAIL</a>
 
-<a name="#binaries">
 ## Getting WAIL
 
+<a name="#binaries">
 ### Distribution
 
 WAIL is distrubted through the projects github releases [page](https://github.com/N0taN3rd/wail/releases).<br>
@@ -26,7 +25,7 @@ Dockerized version coming soon.
 ## Running WAIL
 
 Running the application is as simple as clicking on the binary. <br>
-When the application is run for the first time, an automated setup screen will apear.
+When the application is run for the first time, an automated setup screen will appear.
 This screen happens only once and is necessary as WAIL checks to see how much bootstraping is necessary and does the necessary steps in that process.<br>
 For any other consecutive launches of WAIL a simpler loading screen appears in which WAIL uses  the time it is visible to ensure that Heritrix and OpenWayback are running.
 
