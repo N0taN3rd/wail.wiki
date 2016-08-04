@@ -67,7 +67,7 @@ are detected to have stopped running, a notification will be displayed, and rest
 the service that went down is done here.
 
 The usability of the buttons here is dependent on the status of the services.
-When the services are running the only option available is to to stop them, likewise for
+When the services are running the only option available is to stop them, likewise for
 when it is detected they have stopped running.
 
 <a name="misc"/>
