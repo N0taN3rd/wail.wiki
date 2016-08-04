@@ -9,3 +9,7 @@ A: This is due to the way WAIL is currently distributed (direct download instead
 2. Click on "Security and Privacy"
 3. Select the "Open Anyway" button.
 4. Enter your user password to save the setting.
+
+Q: When I click to show the Heritrix web UI, my browser shows me a warning.
+
+A:
