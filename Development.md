@@ -1,5 +1,5 @@
 ## Contents
-1.  <a href="#devenv">Setting Up The Environment</a>
+1. [Setting Up The Environment](#setting-up-the-environment)
 2.  <a href="#dirs">Repository Structure</a>
 3.  <a href="#devTools"> Development Tools </a>
 4.  <a href="#devScripts"> Scripts </a>
