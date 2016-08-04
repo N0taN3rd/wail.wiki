@@ -2,6 +2,9 @@
 1.  <a href="#devenv">Setting Up The Environment</a>
 2.  <a href="#dirs">Repository Structure</a>
 3.  <a href="#devTools"> Development Tools </a>
+4.  <a href="#devScripts"> Scripts </a>
+5.  <a href="#runningDev"> Running in Development mode </a>
+6.  <a href="#packaging"> Packaging WAIL </a>
 
 # Development
 
@@ -11,7 +14,7 @@
 WAIL is built using [Electron](http://electron.atom.io/) and [Node.js](https://nodejs.org/en/download).
 It is advised to use the same version of Node as packaged with the current version of Electron (as listed on the its [home page](http://electron.atom.io/)).
 
-Any other environment requirements consult the requirments of [node-gyp](https://github.com/nodejs/node-gyp).
+For any other environment requirements consult the requirments of [node-gyp](https://github.com/nodejs/node-gyp).
 
 <a name="#dirs"/>
 ### Repository Structure
@@ -86,52 +89,88 @@ and bundling of the code for packaging.
 
 We also use [electron-prebuilt](https://github.com/electron-userland/electron-prebuilt) for developement and [electron-packager](https://github.com/electron-userland/electron-packager) for packaging WAIL.
 
+Please consult their documentation for more information.
+
+The webpack configurations used are split into three parts:
+ 1. webpack.config.js:
+
+  The development configuration where we place the entry points to WAIL.
+
+ 2. webpack.cofig.production.js:
+
+  The config used when packaging WAIL.
+
+  This file is essencial the same as the development version but in it we use compile time optimizations and minification.
+
+ 3. webpack.config.electron.js:
+
+ Used to turn the electron-main-dev file to the one used for production.
 
 
+<a name="#devScripts"/>
+### Scripts
 
+If you are unfamilure npm or the concept of the package.json please read up on them before continuing on [here](https://docs.npmjs.com/).
 
+To aid in the development process we have provided two shell scripts
+1. bootstrap.sh:
 
-### NPM Scripts
-Use `$ npm run-script <name>` to execute any of the script listed below
+ Executes ``npm install`` and ``npm run download-externals``.
+
+ If you supply the argument build will also execute ``npm run package``
+
+2. doElectron.sh:
+
+    Executes any of the npm scripts listed in the package.json whose name is given as an argument
+
+    Additional arguments
+    * install-start: runs ``npm install`` and ``npm run start-dev``
+    * bootstrap: executes the script `bootstrap.sh`
+    * bootstrap-build: executes the script `bootstrap.sh` with the argument build
+
+NPM Scripts
+
+Use `$ npm run  <name>` to execute any of the script listed below
 
 1. External Dependancies
-    * download-externals: Download the required openjdk and memgator version for current operating systems
-    * download-externals-all: Same as above script but for all operating systems supported by this tool
+    * download-externals: Download the required openjdk and memgator for current operating systems
+    * download-externals-all: Same as the above script but for all operating systems supported by WAIL
 
 2. Development
     * start-dev: Runs both the dev and dev-electron commands
     * dev: Runs the webpack dev server with hot module replacement enabled.
     * dev-electron: Start the electron shell for wail-electron
 
-3. Production
-    * package: Build wail-electron for the current operating systems
-    * package-all: Builds wail-electron for all supported operating systems
-    * package-[windows,linux,osx]: Builds wail-electron for a specific operating systems
+3. Packaging
+    * package: Packages wail-electron for the current operating systems
+    * package-all: Packages wail-electron for all supported operating systems
+    * package-[windows,linux,osx]: Packages wail-electron for a specific operating systems
 
+<a name="#runningDev"/>
+### Running in Development Mode
+Before running in development mode be sure to execute  `npm run download-externals` which downloads the openjdk
+and memgator for the current operating system and copies them into the bundledApps directory.
 
-### Shell scripts
+We use webpack-dev server with `--inline --hot` enabled and use port 9000.
 
-1. bootstrap.sh:
+This can be changed to any open port by modifying the `--port 9000` argument in the *dev* command.
 
- Executes npm install and npm run-script download-externals.
+Once the webpack-dev server has started the files located in the src directory will be watched for changes
+and on change the app be hot reloaded to reflect the changes.
 
- If you supply the argument build will also execute npm run-script package
+The `dev-electron` command relies on the content served by web-pack meaning
+it will start the electron-main-dev file but no content will be shown.
 
+<a name="#packaging"/>
+### Packaging WAIL
 
-2. doElectron.sh:
+Before starting the packaging process be sure to download the external dependancies
+WAIL relies.
 
-    Executes any of the listed npm scripts whose name is given as an argument
+The means to start this process is listed in the <a href="#devScripts"> dev scripts </a>.
 
-    Additional arguments
-    * install-start: runs npm install and npm run-script start-dev
-    * bootstrap: executes the script `bootstrap.sh`
-    * bootstrap-build: executes the script `bootstrap.sh` with the argument build
+After the packaging is complete the exectuables will be placed in a directory
+called releases(`wail/releases`).
 
-
-
-
-### Running in development mode
-If you have not done so all ready `npm install`, `npm run-script download-externals` and copy the downloaded openjdk
-and memgator to the bundled apps directory and finally run `npm run-script start-dev`.
-
-We use webpack-dev server with `--inline --hot` and requires port 9000 to be free.
+The packaged releases follow this naming convention wail-(operating system)-(architecture).
+In the case of building a dmg for Mac OS it is wail-darwin-dmg
