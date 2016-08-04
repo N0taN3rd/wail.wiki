@@ -16,4 +16,4 @@ A: This is normal and it is safe to add the exception. For more information on t
 
 Q: When I open the Heritrix web UI using Safari I am prompted to login in.
 
-A: WAIL can not automatically log in for a user who is using the Safari as the default browser. WAIL sets the username to lorem and the password to ipsum. Using these credentials will let you access the web UI. For more information please consult this section of the Heritrix [documentation](https://webarchive.jira.com/wiki/display/Heritrix/Web-based+User+Interface).
+A: WAIL can not automatically log in for a user who is using Safari as the default browser. WAIL sets the username to lorem and the password to ipsum. Using these credentials will let you access the web UI. For more information please consult this section of the Heritrix [documentation](https://webarchive.jira.com/wiki/display/Heritrix/Web-based+User+Interface).
