@@ -15,7 +15,7 @@ The tools used in the web archiving process typically consist of a web crawler (
 
 WAIL (Web Archiving Integration Layer) is a stand-alone GUI-based application that provides one-click configuration and utilization of both Heritrix and OpenWayback on a user's personal computer.
 
-<a name="#wailPurpose" />
+<a name="wailPurpose" />
 ## What Is WAIL's Purpose?
 
 WAIL is designed to:
@@ -24,7 +24,7 @@ WAIL is designed to:
 * Streamline the process of creating and viewing web archives.
 * Simplify the configuration of the archiving tools.
 
-<a name="#aWailOfaProblem" />
+<a name="aWailOfaProblem" />
 ## What Problems Does WAIL Solve?
 
 Both Heritrix and OpenWayback require specific configurations depending on which operating system they are being run. Each operating system has its own set of required dependencies to effectively use these archiving tools. Installing and configuring the tools and dependencies requires users to have a somewhat technical background and administrator permissions. Further, configuring Heritrix crawls is not always straightforward, thus adding another technical requirement  for potential users of the tools.
