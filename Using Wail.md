@@ -38,7 +38,7 @@ will take you to it. Clicking on the same section you are currently at does noth
 ### Wayback
 ![Wail OpenWayback interface](images/wayback.png)
 
-The OpenWayback screen quick access to the OpenWayback web-ui and the location of the warc files.
+The OpenWayback screen provides quick access to the web-ui and the location of the warc files.
 Users can add warcs to this location to be added to local collection WAIL is creating for them.
 
 The full configuration file of OpenWayback is opened in the default editor of
