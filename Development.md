@@ -13,7 +13,7 @@ It is advised to use the same version of Node as packaged with the current versi
 
 Any other environment requirements consult the requirments of [node-gyp](https://github.com/nodejs/node-gyp).
 
-<a name="#dirs">
+<a name="#dirs"/>
 ### Repository Structure
 ```
 wail
@@ -76,7 +76,7 @@ for more information as to why the src tree is structured in this way.
 In short WAIL uses [React](https://facebook.github.io/react/) as its ui-framework and React projects are recommended to use a particular directory structue, which expresses how the app works.
 When moving from python to using Electron this style for the project made sense and we recommand that contributors follow this style as well. Along with the directory structure this project uses the [Standard](http://standardjs.com/) style for javascript as it enforces a uniform coding style and convention.
 
-<a name="#devTools">
+<a name="#devTools"/>
 ### Development Tools
 
 This project uses [Webpack](https://webpack.github.io/) to provide hot reloading to the renderer process of Electron
