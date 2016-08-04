@@ -1,3 +1,3 @@
-OS X Screen Shots
+OS X Screenshots
 height
-hieght 
+height 
