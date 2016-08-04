@@ -16,7 +16,7 @@ It is advised to use the same version of Node as packaged with the current versi
 
 For any other environment requirements consult the requirments of [node-gyp](https://github.com/nodejs/node-gyp).
 
-<a name="#dirs"/>
+<a name="dirs"/>
 ### Repository Structure
 ```
 wail
