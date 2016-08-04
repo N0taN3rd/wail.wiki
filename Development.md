@@ -146,7 +146,7 @@ Use `$ npm run  <name>` to execute any of the script listed below
     * package-all: Packages wail-electron for all supported operating systems
     * package-[windows,linux,osx]: Packages wail-electron for a specific operating systems
 
-<a name="#runningDev"/>
+<a name="runningDev"/>
 ### Running in Development Mode
 Before running in development mode be sure to execute  `npm run download-externals` which downloads the OpenJDK
 and MemGator for the current operating system and copies them into the bundledApps directory.
