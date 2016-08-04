@@ -113,6 +113,7 @@ The webpack configurations used are split into three parts:
 If you are unfamiliar with npm or the concept of the package.json please read up on them before continuing on [here](https://docs.npmjs.com/).
 
 To aid in the development process we have provided two shell scripts
+
 1. bootstrap.sh:
 
  Executes ``npm install`` and ``npm run download-externals``.
