@@ -31,4 +31,4 @@ When the application is run for the first time, an automated setup screen will a
 This screen checks to see how much bootstrapping is necessary and performs steps to setup WAIL.<br>
 On subsequent launches, WAIL displays a simpler loading screen that uses the time it is visible to ensure that Heritrix and OpenWayback are running.
 
-If you are an *OS X user* and *do not have Java* installed, WAIL will guide you through the process of how to install it. This is due to Apple's requirements for Java on its operating system. For all other supported operating systems, a build of the [OpenJDK](http://openjdk.java.net/) is packaged with the application.
+If you are an *OS X user* and *do not have Java* installed, WAIL will guide you through the process of how to install it. This is due to Apple's requirements for Java on its operating system. Heritrix and OpenWayback required Java to run. For all other supported operating systems, a build of the [OpenJDK](http://openjdk.java.net/) is packaged with the application.
