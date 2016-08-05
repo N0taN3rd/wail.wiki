@@ -1,5 +1,3 @@
-# Development Roadmap
-
 As stated in this blog [post](http://ws-dl.blogspot.com/2016/06/2016-06-03-lipstick-or-ham-next-steps.html) by the original creator of WAIL [Mat Kelly](https://twitter.com/machawk1) simply re-working the UI will add nothing
 to the usefulness of WAIL. Also stated in the post was that moving forward with the development of WAIL was at a standstill due to technical issues which were compounded by drastic changes made by the operating systems supported.
 
