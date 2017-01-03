@@ -37,6 +37,7 @@ the Web Archive Collections Manager documentation provided by [pywb](https://git
 <a name="colView"/>
 ## Collection View
 ![Select New Collection Button](images/collectionView.png)
+
 The collection view displays details about a specific collection.
 
 ##### Description
@@ -50,10 +51,10 @@ Each seed is listed along information about it
 - Mementos: The number of Mementos for the seed in the collection
 
 To view the seed in the Wayback click the `View In Wayback` button beside each seed.
-On click the Wayback page for the seed will open up in the default browser.
+On click, the Wayback page for the seed will open up in the default browser.
 
 ##### Viewing Seeds Archive Configurations
 Clicking the `Show Archive Configurations` button will display the configurations for each seed
 
 ##### Adding Seeds To A collection
-To add a seed to a collection click the the fab button on the bottom right hand side of the collection view screen. For more informatin about this is found in the [[Adding To A Collection|Adding-To-A-Collection]] section of this wiki.
+To add a seed to a collection click the the fab button on the bottom right-hand side of the collection view screen. For more information about this is found in the [[Adding To A Collection|Adding-To-A-Collection]] section of this wiki.
