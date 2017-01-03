@@ -21,6 +21,7 @@ The `Check Seed` button allows you view summary information about the seed url.
 This summary information includes the *HTTP Status Code* and information about the embedded resources contained in the page.
 
 An example of this functionality can be seen below for `http://example.com`
+
 ![Check Seed](images/checkSeed.png)
 
 
@@ -30,6 +31,7 @@ Seeds can also be added from the file system of the host machine by clicking the
 ![Add Seed From Filesystem](images/addSeedFs.png)
 
 To add a (W)arc file simply drag and drop it into the screen. Once WAIL has processed the (W)arc file the selection process for the seed's url will be displayed as seen below.
+
 ![Choosing Correct Seed From Filesystem Add](images/chooseCorrectSeedFsAdd.png)
 
 Once the seed's url has been selected clicking on the `Add (W)arc Seed(s)` button will add the file to the collection and it will be available for replay from the [[view collection screen|Collections]].
