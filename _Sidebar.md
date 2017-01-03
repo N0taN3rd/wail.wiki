@@ -1,18 +1,18 @@
 **Intro**
-* [[Why-Wail?]]
-* [[About-Wail]]
+* [[Why Wail?]]
+* [[About Wail]]
 
 **Getting Started**
-* [[Obtaining-Wail]]
-* [[Running-WAIL]]
+* [[Obtaining Wail]]
+* [[Running WAIL]]
 
 **Using WAIL**
-* [[Navigating-WAIL]]
+* [[Navigating WAIL]]
 * [[Collections]]
-* [[Adding-To-A-Collection]]
+* [[Adding To A Collection]]
 * [[Heritrix]]
 * [[Services]]
 * [[Miscellaneous]]
-* [[Twitter-Archiving]]
-* [[Twitter-Authorization]]
+* [[Twitter Archiving]]
+* [[Twitter Authorization]]
 * [[FAQ]]
