@@ -44,7 +44,7 @@ The collection view displays details about a specific collection.
 The collections description is displayed above the seeds for a collection.
 
 ##### Seeds
-Each seed is listed along information about it
+Each seed is listed along with information about it
 - Seed Url: The Url
 - Added: The date time it was added to the Collection
 - Last Archived: The last time it was archived through WAIL
@@ -57,4 +57,4 @@ On click, the Wayback page for the seed will open up in the default browser.
 Clicking the `Show Archive Configurations` button will display the configurations for each seed
 
 ##### Adding Seeds To A collection
-To add a seed to a collection click the the fab button on the bottom right-hand side of the collection view screen. For more information about this is found in the [[Adding To A Collection|Adding-To-A-Collection]] section of this wiki.
+To add a seed to a collection click the fab button on the bottom right-hand side of the collection view screen. For more information about this is found in the [[Adding To A Collection|Adding-To-A-Collection]] section of this wiki.
