@@ -1,9 +1,9 @@
 If you have not signed into Twitter before through WAIL when accessing the Twitter Archival feature then this section will be displaying a message asking you to sign.
-For more information about the signin process please visit the
+For more information about the sign in process please visit the
 [[Twitter Authorization|Twitter-Authorization]] section of this wiki.
 
 ### Archiving Twitter
-Currently there are two options for Twitter archival feature implemented in WAIL.
+Currently, there are two options for Twitter archival feature implemented in WAIL.
 
 The first is monitoring a user’s timeline for tweets which
 were tweeted after the monitoring has started with the option of selecting only the tweets containing
@@ -12,6 +12,7 @@ hashtags specified during configuration.
 The second, a slight variation of the first, will only archive tweets that have specific keywords in the tweet’s body as specified during configuration.
 
 The interface for this is seen below.
+
 ![WAIL Twitter Configs](images/twitterArchiveConfig.png)
 
 #### General Configuration
@@ -29,12 +30,13 @@ Both share the same general configuration parameters
 </dl>
 
 For example the general configuration for monitoring a user's timeline can be seen below
+
 <p align="center">
  ![user timeline](images/twitterTimeline.png)
 </p>
 
-#### Additonal configuration
-Where the two modes differ is in the additonal configuration options.
+#### Additional configuration
+Where the two modes differ is in the additional configuration options.
 
 Optional           |  Not Optional
 :-------------------------:|:-------------------------:
@@ -43,6 +45,6 @@ Optional           |  Not Optional
 
 The hashtags option available when archiving all tweets when monitoring a user's timeline is optional.
 
-A situation when this optional filtering criteria would be desired is when a user is a heavy tweeter alot and includes the same hashtag in those tweets but the body of those tweets do not share similar terms.
+A situation when this optional filtering criterion would be desired is when a user is a heavy tweeter and includes the same hashtag(s) in those tweets but the body of those tweets do not share similar terms.
 
 This is the primary distinction between the two modes.
