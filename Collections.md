@@ -1,4 +1,4 @@
-WAIL associates Web Archives to a named collection and provides a interface for them similar to the subscription service [Archive-It](https://archive-it.org).
+WAIL associates Web Archives to a named collection and provides an interface for them similar to the subscription service [Archive-It](https://archive-it.org).
 
 By default WAIL comes with an initial collection named *default* and allows for creation of additional collections from the <a href="#colSellect">colllection selection</a> screen.
 
@@ -7,10 +7,11 @@ Additional options are provided when <a href="#colView">vewing</a> a collection 
 <a name="colSellect"/>
 ## Collection Selection
 ![Select New Collection Button](images/wailSelectCol.png)
+
 The collections screen displays the collections created through WAIL.
 
 This view displays the collection name along with some summary information about the collection.
-- Seeds: How many seeds are assocated to the collection
+- Seeds: How many seeds are associated with the collection
 - Last Updated: the last time(date and time) the collection was updated
 - Size: How large is the collection on the file system
 
@@ -24,7 +25,7 @@ at the upper right hand correner of the <a href="#colSellect">colllection select
 After doing so the New Collection dialog will appear.
 ![New Collection Creation Fields](images/newColCreateDialog.png)
 
-From this dialog the collection name, title and description can be specified.
+From this dialog, the collection name, title and description can be specified.
 
 There is a single constraint for the name field which is it must not contain a space.
 
