@@ -20,9 +20,11 @@ Clicking on the name of collection will take you to the <a href="#colView">colle
 ## Collection Creation
 To create a new colletion click on the new collection button (seen below) located
 at the upper right hand correner of the <a href="#colSellect">colllection selection</a> screen.
+
 ![Select New Collection Button](images/wailHomeHighlightNewCol.png)
 
 After doing so the New Collection dialog will appear.
+
 ![New Collection Creation Fields](images/newColCreateDialog.png)
 
 From this dialog, the collection name, title and description can be specified.
