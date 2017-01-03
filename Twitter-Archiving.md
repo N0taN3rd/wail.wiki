@@ -24,16 +24,14 @@ Both share the same general configuration parameters
     WAIL must be left running for duration of the monitoring.
   </dd>
   <dt>Screen Name</dt>
-  <dd>The screen name of the Twitter user whoes timeline to monitor</dd>
+  <dd>The screen name of the Twitter user whose timeline to monitor</dd>
   <dt>For Collection</dt>
   <dd>The collection to which the archive will be added to</dd>
 </dl>
 
-For example the general configuration for monitoring a user's timeline can be seen below
+For example, the general configuration for monitoring a user's timeline can be seen below
 
-<p align="center">
  ![user timeline](images/twitterTimeline.png)
-</p>
 
 #### Additional configuration
 Where the two modes differ is in the additional configuration options.
