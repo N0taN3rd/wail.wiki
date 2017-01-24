@@ -1,6 +1,6 @@
 **Intro**
 * [[Why WAIL?]]
-* [[About WAILl]]
+* [[About WAIL]]
 
 **Getting Started**
 * [[Obtaining WAIL]]
