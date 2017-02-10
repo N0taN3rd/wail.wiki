@@ -1,5 +1,6 @@
 ## Launching WAIL
 Running the application is as simple as double clicking on the binary.
+Do not put a space in the name of the application, Heritrix will not run because of that.
 
 ## Initial setup
 When the application is run for the first time, an automated setup screen will appear.
