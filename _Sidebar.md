@@ -1,9 +1,9 @@
 **Intro**
-* [[Why Wail?]]
-* [[About Wail]]
+* [[Why WAIL?]]
+* [[About WAIL]]
 
 **Getting Started**
-* [[Obtaining Wail]]
+* [[Obtaining WAIL]]
 * [[Running WAIL]]
 
 **Using WAIL**

@@ -1,8 +1,8 @@
 WAIL associates Web Archives to a named collection and provides an interface for them similar to the subscription service [Archive-It](https://archive-it.org).
 
-By default WAIL comes with an initial collection named *default* and allows for creation of additional collections from the <a href="#colSellect">colllection selection</a> screen.
+By default WAIL comes with an initial collection named *default* and allows for creation of additional collections from the <a href="#colSellect">collection selection</a> screen.
 
-Additional options are provided when <a href="#colView">vewing</a> a collection or adding a new Web Archive to a collection.
+Additional options are provided when <a href="#colView">viewing</a> a collection or adding a new Web Archive to a collection.
 
 <a name="colSellect"/>
 ## Collection Selection

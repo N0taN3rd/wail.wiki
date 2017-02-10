@@ -1,5 +1,6 @@
 ### Sign In
 In order to use the Twitter Archival feature of WAIL you must first sign into Twitter through WAIL.
+
 Until you do so the message seen below will be present when accessing this feature.
 
 ![WAIL Twitter Sign In](images/twitterSignIn.png)
@@ -20,4 +21,6 @@ This authorization ensures that the interactions with Twitter done on your behal
 ### What WAIL Will Do With Authorization
 Like applications such as [TweetDeck](https://tweetdeck.twitter.com/) WAIL uses this authorization to access multiple Twitter timelines (**feeds**) on your behalf. 
 
-WAIL will not post tweets or update your account. WAIL only uses this authorization to allow preservation of Twitter content that is important to you.
+WAIL will not post tweets or update your account. 
+
+WAIL only uses this authorization to allow preservation of Twitter content that is important to you.
