@@ -7,7 +7,7 @@ Every time a new version of WAIL is released, application executables will be pr
 
 WAIL supports the three major operating systems.<br>
 
-* OS X: dmg installer or a portable .app
+* macOS (and OS X): dmg installer or a portable .app
 * Linux: compiled binary
 * Windows: exec
 
