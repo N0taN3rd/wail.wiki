@@ -1,4 +1,4 @@
-Accessing the navigation bar of WAIL is done by clicking the hamburger menu icon in the upper left-hand corner of the UI.
+Accessing the navigation bar of WAIL is done by clicking the hamburger menu icon (☰) in the upper left-hand corner of the UI.
 
 ### Application Navigation
 Each part of the application is listed in this nav bar seen below.
