@@ -30,8 +30,8 @@ Seeds can also be added from the file system of the host machine by clicking the
 
 ![Add Seed From Filesystem](images/addSeedFs.png)
 
-To add a (W)arc file simply drag and drop it into the screen. Once WAIL has processed the (W)arc file the selection process for the seed's url will be displayed as seen below.
+To add a (W)ARC file, drag-and-drop it into the screen. Once WAIL has processed the file, the selection process for the seed's URL will be displayed as seen below.
 
 ![Choosing Correct Seed From Filesystem Add](images/chooseCorrectSeedFsAdd.png)
 
-Once the seed's url has been selected clicking on the `Add (W)arc Seed(s)` button will add the file to the collection and it will be available for replay from the [[view collection screen|Collections]].
+Once the seed's url has been selected clicking on the `Add (W)ARC Seed(s)` button will add the file to the collection and it will be available for replay from the [[view collection screen|Collections]].
