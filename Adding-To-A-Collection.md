@@ -1,10 +1,10 @@
 ### Adding Seeds From Live Web
 ![Add Seed Live Web](images/addSeed.png)
 
-Adding a seed from the live web is a simple as entering the url of the seed, selecting an archive configuring and pressing the `Add and Archive Now` button.
+A seed may be added from the live web by entering the URL of the seed, selecting an archive configuration, and pressing the `Add and Archive Now` button.
 
 ##### Archive Configuration
-The archive configuration determines how the page, it's embedded resources and links from the page will be preserved.
+The archive configuration determines how the page, its embedded resources, and links from the page will be preserved.
 
 <dl>
   <dt>Page Only</dt>
