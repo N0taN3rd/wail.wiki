@@ -1,8 +1,8 @@
 # Frequently Asked Questions (FAQ)
 
-Q: My Mac says WAIL can't be opened because it is from an identified developer.
+Q: My Mac says WAIL can't be opened because it is from an unidentified developer.
 
-A: This is due to the way WAIL is currently distributed (direct download instead of through the App Store). We hope to fix this soon but in the meantime, to allow WAIL to run on your system, follow this procedure, which only needs to be completed on first run:
+A: This is due to the way WAIL is currently distributed (direct download instead of through the App Store). To allow WAIL to run on your system, follow this procedure, which only needs to be completed on first run:
 
 
 1. Go to  > System Preferences...
