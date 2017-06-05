@@ -1,8 +1,6 @@
-WAIL associates Web Archives to a named collection and provides an interface for them similar to the subscription service [Archive-It](https://archive-it.org).
+WAIL associates Web Archives to a named collection and provides an interface for them, similar to the subscription service [Archive-It](https://archive-it.org).
 
-By default WAIL comes with an initial collection named *default* and allows for creation of additional collections from the <a href="#colSellect">collection selection</a> screen.
-
-Additional options are provided when <a href="#colView">viewing</a> a collection or adding a new Web Archive to a collection.
+By default, WAIL comes with an initial collection named *default* and allows for creation of additional collections from the <a href="#colSellect">collection selection</a> screen. Additional options are provided when <a href="#colView">viewing</a> a collection or adding a new Web Archive to a collection.
 
 <a name="colSellect"/>
 ## Collection Selection
@@ -10,28 +8,26 @@ Additional options are provided when <a href="#colView">viewing</a> a collection
 
 The collections screen displays the collections created through WAIL.
 
-This view displays the collection name along with some summary information about the collection.
-- Seeds: How many seeds are associated with the collection
-- Last Updated: the last time(date and time) the collection was updated
-- Size: How large is the collection on the file system
+This view displays the collection name along with some summary information about the collection:
+- Seeds: Number of seeds associated with the collection
+- Last Updated: Last time (date and time) the collection was updated
+- Size: Disk space used by the collection on the file system
 
-Clicking on the name of collection will take you to the <a href="#colView">collection vew</a>.
+Clicking on the name of a collection will take you to the <a href="#colView">collection view</a>.
 
 ## Collection Creation
-To create a new colletion click on the new collection button (seen below) located
-at the upper right hand correner of the <a href="#colSellect">colllection selection</a> screen.
+To create a new collection, click on the new collection button (seen below) located
+at the upper right hand corner of the <a href="#colSellect">collection selection</a> screen.
 
 ![Select New Collection Button](images/wailHomeHighlightNewCol.png)
 
-After doing so the New Collection dialog will appear.
+After doing this, the New Collection dialog will appear.
 
 ![New Collection Creation Fields](images/newColCreateDialog.png)
 
-From this dialog, the collection name, title and description can be specified.
+From this dialog, the collection name, title, and description can be specified. There is a single constraint for the name field which is it must not contain a space.
 
-There is a single constraint for the name field which is it must not contain a space.
-
-For more information as to why this constraint is in place please consult
+For more information as to why this constraint is in place, please consult
 the Web Archive Collections Manager documentation provided by [pywb](https://github.com/ikreymer/pywb/wiki/Auto-Configuration-and-Web-Archive-Collections-Manager).
 
 <a name="colView"/>
