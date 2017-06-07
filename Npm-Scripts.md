@@ -7,11 +7,11 @@ $ npm run <script-name>
 WAIL creates single file bundles for each part of WAIL using [webpack](https://webpack.github.io/docs/)
 <dl>
   <dt>build-main</dt>
-  <dd>Create bundle for `wail-ui/ui-main.js` the Electron entry point of WAIL</dd>
+  <dd>Create bundle for <b>wail-ui/ui-main.js</b> the Electron entry point of WAIL</dd>
   <dt>build-renderer</dt>
-  <dd>Create bundle for `wail-ui/wail.js` the UI entry point of WAIL</dd>
+  <dd>Create bundle for <b>wail-ui/wail.js</b> the UI entry point of WAIL</dd>
   <dt>build-core</dt>
-  <dd>Create bundle for `wail-core`, `wail-ui/loadingScreens`, and `wail-ui/background`</dd>
+  <dd>Create bundle for <b>wail-core</b>, <b>wail-ui/loadingScreens</b>, and <b>wail-ui/background</b></dd>
   <dt>build-wail-for-tests</dt>
   <dd>Create the bundles for WAIL for usage when running the tests</dd>
 </dl>
