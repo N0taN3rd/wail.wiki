@@ -2,17 +2,17 @@
 Until these can be made interactive or a better textual breakdown for these
 is made a nice images will have to do :smiley:
 
-## wail-ui
+## wail-ui/wail
 ![](images/moduleGraphs/wail-ui.png)
 
-## wail electron entry (ui-main)
+## wail-ui/ui-main
 ![](images/moduleGraphs/wail-electron-entry.png)
 
 ## wail-core/archiveMan
 
 ![](images/moduleGraphs/archiveMan.png)     
 
-##wail-core/crawlMan
+## wail-core/crawlMan
 
 ![](images/moduleGraphs/crawlMan.png)
 
