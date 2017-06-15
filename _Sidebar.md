@@ -19,3 +19,5 @@
 
 **Development**
 * [[Npm Scripts]]
+* [[WAIL Project Structure]]
+* [[WAIL name modules]]

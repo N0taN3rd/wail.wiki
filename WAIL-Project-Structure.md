@@ -1,0 +1,33 @@
+# Project Structure
+## wail-[name]
+The directories with the prefix of `wail` contain files directly related
+to the application itself. More information about their contents can be found [[here |WAIL name modules]]
+ - wail-archiver: contains the browser based crawler code
+ - wail-core: contains (window,archives,crawl,process) managers and files
+   relating to running the core of WAIL
+ - wail-twitter: contains the twitter monitoring code
+ - wail-ui: contains the UI code and all entry points for WAIL and its background windows
+
+## bundledApps
+This directory contains all binaries packaged with WAIL, namely Heritrix and Pywb
+as well as any additional binaries WAIL relies on
+
+## webpackConfigs
+This directory contains the webpack configuration files (dev and production) used by WAIL
+- core: webpack config files for WAIL core
+- deving: webpack config file used for hot reloading only a specific subsection of WAIL if needed
+- test: webpack config files used to build WAIL for testing
+- ui: webpack config files used for the UI of WAIL
+
+## tools
+This directory contains support scripts used in the development process of WAIL
+
+## tests
+This directory contains the tests
+
+## directories during development of WAIL
+- wail-config: contains the settings database files and logs used or generated during development
+- zips: contains the zip files for `open-jdks`
+- memgators: contains the memgators used by wail
+- dist: contains the bundles produced when building the production version of WAIL
+- release: contains the binaries of WAIL produced when building the application
