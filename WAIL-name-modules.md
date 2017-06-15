@@ -1,6 +1,6 @@
 # WAIL-[name] Module Structure
 Until these can be made interactive or a better textual breakdown for these
-is made a nice images will have to do :smiley:
+is made some nice images will have to do :smiley:
 
 ## wail-ui/wail
 ![](images/moduleGraphs/wail-ui.png)
