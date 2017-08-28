@@ -17,11 +17,11 @@ WAIL creates single file bundles for each part of WAIL using [webpack](https://w
 </dl>
 
 ## Development Aids
-WAIL utalizes webpacks [hot module reloading](https://webpack.github.io/docs/hot-module-replacement.html) to aid in developing the process
+WAIL utilizes webpack's [hot module reloading](https://webpack.github.io/docs/hot-module-replacement.html) to aid in developing the process.
 
-This functionality is enabled through webpacks [cli](https://webpack.github.io/docs/cli.html) options for these commands from the `scripts` section of the projects `package.json`.
+This functionality is enabled through webpack's [cli](https://webpack.github.io/docs/cli.html) options for these commands from the `scripts` section of the projects `package.json`.
 
-For development on Windows the suffix `win` is added to indicate which one to use
+For development on Windows the suffix `win` is added to indicate which one to use.
 
 <dl>
   <dt>dev-core, dev-core-win</dt>
@@ -64,8 +64,8 @@ To package for a specific platform only use
 - package-osx
 
 ## Linting
-WAIL conforms to the [Standard](https://github.com/feross/standard) style for JS
+WAIL conforms to the [Standard](https://github.com/feross/standard) style for JS.
 
-To lint WAIL use `standard` which when complete will print a report to the console
+To lint WAIL use `standard` which when complete will print a report to the console.
 
-To fix basic issues run `standard-fix`
+To fix basic issues run `standard-fix`.
