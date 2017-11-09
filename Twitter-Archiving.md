@@ -1,4 +1,4 @@
-If you have not signed into Twitter before through WAIL when accessing the Twitter Archival feature then this section will be displaying a message asking you to sign.
+If you have not signed into Twitter before through WAIL when accessing the Twitter Archival feature then this section will be displaying a message asking you to sign in.
 For more information about the sign in process please visit the
 [[Twitter Authorization|Twitter-Authorization]] section of this wiki.
 
