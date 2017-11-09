@@ -1,12 +1,13 @@
 # Project Structure
 ## wail-[name]
-The directories with the prefix of `wail` contain files directly related
-to the application itself. More information about their contents can be found [[here |WAIL name modules]]
- - wail-archiver: contains the browser based crawler code
- - wail-core: contains (window,archives,crawl,process) managers and files
-   relating to running the core of WAIL
- - wail-twitter: contains the twitter monitoring code
- - wail-ui: contains the UI code and all entry points for WAIL and its background windows
+The directories with the prefix of `wail` contain files directly related to the application itself. Briefly, each directory contains:
+ - wail-archiver: browser based crawler code
+ - wail-core: window, archives, crawl, and process managers and files relating to running the core of WAIL
+ - wail-twitter: Twitter monitoring code
+ - wail-ui: user interface (UI) code and all entry points for WAIL and its background windows
+
+More detailed information about each directory's contents can be found in the [[WAIL name modules]] section. 
+
 
 ## bundledApps
 This directory contains all binaries packaged with WAIL, namely Heritrix and Pywb
@@ -20,10 +21,10 @@ This directory contains the webpack configuration files (dev and production) use
 - ui: webpack config files used for the UI of WAIL
 
 ## tools
-This directory contains support scripts used in the development process of WAIL
+This directory contains support scripts used in the development process of WAIL.
 
 ## tests
-This directory contains the tests
+This directory contains programmatic tests to help verify correctness of functionality in WAIL.
 
 ## directories during development of WAIL
 - wail-config: contains the settings database files and logs used or generated during development
