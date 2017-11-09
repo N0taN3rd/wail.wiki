@@ -1,10 +1,12 @@
 # Project Structure
+This page describes the structure of the code, assets, and other files that make up WAIL both for usage and for building the application from source.
+
 ## wail-[name]
 The directories with the prefix of `wail` contain files directly related to the application itself. Briefly, each directory contains:
- - wail-archiver: browser based crawler code
- - wail-core: window, archives, crawl, and process managers and files relating to running the core of WAIL
- - wail-twitter: Twitter monitoring code
- - wail-ui: user interface (UI) code and all entry points for WAIL and its background windows
+ - **wail-archiver:** browser based crawler code
+ - **wail-core:** window, archives, crawl, and process managers and files relating to running the core of WAIL
+ - **wail-twitter:** Twitter monitoring code
+ - **wail-ui:** user interface (UI) code and all entry points for WAIL and its background windows
 
 More detailed information about each directory's contents can be found in the [[WAIL name modules]] section. 
 
