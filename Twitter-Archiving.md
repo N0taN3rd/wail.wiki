@@ -7,13 +7,11 @@ For more information about the sign in process please visit the
 ### Archiving Twitter
 Currently, there are two options for Twitter archival feature implemented in WAIL.
 
-The first is monitoring a user’s timeline for tweets which
-were tweeted after the monitoring has started with the option of selecting only the tweets containing
+1. Monitor a user's timeline for tweets that were tweeted after the monitoring process was started with the option of selecting only the tweets containing
 hashtags specified during configuration.
+2. Only archive tweets that have specific keywords in the tweet's body as specified during configuration.
 
-The second, a slight variation of the first, will only archive tweets that have specific keywords in the tweet’s body as specified during configuration.
-
-The interface for this is seen below.
+The interface for this is shown below.
 
 ![WAIL Twitter Configs](images/twitterArchiveConfig.png)
 
