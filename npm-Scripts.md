@@ -4,7 +4,7 @@ $ npm run <script-name>
 ```
 
 ## Building Individual Sections Of WAIL
-WAIL creates single file bundles for each part of WAIL using [webpack](https://webpack.github.io/docs/)
+WAIL creates single file bundles for each part of WAIL using [webpack](https://webpack.github.io/docs/).
 <dl>
   <dt>build-main</dt>
   <dd>Create bundle for <b>wail-ui/ui-main.js</b> the Electron entry point of WAIL</dd>
